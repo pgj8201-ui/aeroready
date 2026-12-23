@@ -34,6 +34,7 @@ git switch feature/park
 python -m venv .venv
 ```
 
+YOUR-ID 에는 본인 깃허브 ID를 입력합니다.
 가상환경 활성화: macOS/Linux는 `source .venv/bin/activate`, Windows PowerShell은 `.\.venv\Scripts\Activate.ps1`.
 이후 `python -m pip install -r requirements.txt`. requirements.txt는 최소 후보 목록이며, 팀이 동일 환경에서 검증한 버전은 이후 확정합니다.
 
