@@ -1,0 +1,8 @@
+# 최소 후보 의존성; 팀 환경 테스트 후 버전 고정
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+streamlit

@@ -1,0 +1,22 @@
+# 데이터는 별도 공유, 자리표시자만 추적
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+*.zip
+*.tar.gz
+*.pkl
+*.joblib
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
