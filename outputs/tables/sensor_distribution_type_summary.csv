@@ -1,0 +1,4 @@
+﻿distribution_type,sensor_count,sensors
+상수 변수,6,"S01, S05, S10, S16, S18, S19"
+일반 변수,14,"S02, S03, S04, S07, S08, S09, S11, S12, S13, S14, S15, S17, S20, S21"
+저변동 변수,1,S06
